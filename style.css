@@ -190,6 +190,11 @@ h1 { font-size: 2.8rem; line-height: 1.15; margin: 0 0 12px; }
 @media (max-width: 900px) { .grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }
 
+/* Contact */
+.contact-note { color: var(--text-soft); margin: 0 0 24px; }
+.contact-email { color: var(--text-soft); font-size: 0.95rem; margin: 0 0 24px; }
+button.btn { font-family: inherit; font-size: 1rem; background: transparent; cursor: pointer; }
+
 /* Footer */
 footer {
   text-align: center;
