@@ -36,7 +36,7 @@
         </div>
         <div class="small-links">
           <a href="https://github.com/charlenetxy">GitHub</a>
-          <a href="https://www.linkedin.com/in/charlenetooh" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://www.linkedin.com/in/charlenetooh">LinkedIn</a>
           <a href="mailto:ctooh001@e.ntu.edu.sg">Email</a>
           <a href="./resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a> <!-- TODO: Upload updated PDF -->
         </div>
@@ -163,7 +163,19 @@
       </div>
     </section>
     
-    <section id="contact"><h2>Contact</h2></section>
+    <section id="contact">
+      <h2>Contact</h2>
+      <p class="contact-note">Feel free to reach out about internships, entry-level roles or my projects.</p>
+      <div class="buttons">
+        <a class="btn btn-primary" href="mailto:ctooh001@e.ntu.edu.sg">Send an email</a>
+        <button class="btn btn-secondary" id="copy-email" type="button">Copy email address</button>
+      </div>
+      <p class="contact-email">ctooh001@e.ntu.edu.sg</p>
+      <div class="small-links">
+        <a href="https://github.com/charlenetxy">GitHub</a>
+        <a href="https://www.linkedin.com/in/charlenetooh">LinkedIn</a>
+      </div>
+    </section>
 
   </main>
 
@@ -183,6 +195,16 @@
           card.hidden = !show;
         });
       });
+    });
+  </script>
+  
+  <script>
+    const copyBtn = document.getElementById('copy-email');
+    copyBtn.addEventListener('click', () => {
+      navigator.clipboard.writeText('ctooh001@e.ntu.edu.sg')
+        .then(() => { copyBtn.textContent = 'Copied'; })
+        .catch(() => { copyBtn.textContent = 'Copy it from the text below'; });
+      setTimeout(() => { copyBtn.textContent = 'Copy email address'; }, 2500);
     });
   </script>
   
